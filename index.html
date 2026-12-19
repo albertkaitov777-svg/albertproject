@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Albert Studio — сайты и Telegram-боты для бизнеса</title>
+  <meta name="description" content="Персональная веб-студия Альберта во Владикавказе. Дизайн, разработка и поддержка сайтов и Telegram-ботов для малого бизнеса.">
+  <meta property="og:title" content="Albert Studio — сайты и боты для бизнеса">
+  <meta property="og:description" content="Студия Альберта во Владикавказе. Посмотрите интерактивные примеры работ и обсудите свой проект в Telegram.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="studio.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="send" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.8 3.1c.8-.3 1.4.2 1.2 1.4L19.6 21c-.2 1-1 1.2-1.8.7l-6.1-4.5c-1-.7-.5-1.4 0-1.9l7-6.6c.4-.4.1-.7-.4-.4l-9.6 6.1c-.7.4-1.4.5-2.2.2L1.7 13c-1.1-.4-1.1-1.2.2-1.7z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 15a2 2 0 0 1-1-2V6a3 3 0 0 1 3-3h7a2 2 0 0 1 2 1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap bar">
+      <a href="#top" class="brand" aria-label="Albert Studio, в начало">
+        <img src="assets/mark.svg" width="38" height="33" alt="">Albert Studio
+      </a>
+      <button class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню" type="button"><span></span><span></span></button>
+      <nav class="navigation" id="navigation" aria-label="Навигация">
+        <a href="#work">Работы</a>
+        <a href="#services">Услуги</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="#contact" class="button dark" data-telegram>Telegram <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="availability">Открыт для проектов</p>
+        <h1 id="headline">Сайты и боты<br>для бизнеса<span class="accent">.</span></h1>
+        <p class="intro">Я Альберт, дизайнер и разработчик<br>из Владикавказа.</p>
+        <div class="actions">
+          <a class="button blue" href="#contact" data-telegram="Здравствуйте, Альберт! Хочу обсудить проект.">Обсудить проект <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="work-link" href="#work">Смотреть работы <svg aria-hidden="true" class="down"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="sculpture" aria-hidden="true">
+        <img src="assets/images/glass.webp" width="1254" height="1254" fetchpriority="high" alt="">
+      </div>
+    </section>
+
+    <section id="work" class="portfolio" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="work-heading">Избранные работы</h2>
+          <div class="controls">
+            <button type="button" class="circle prev" aria-label="Предыдущая работа" aria-controls="gallery"><svg aria-hidden="true" class="left"><use href="#chevron"/></svg></button>
+            <button type="button" class="circle next" aria-label="Следующая работа" aria-controls="gallery"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery" id="gallery" aria-label="Концепты проектов" role="group">
+          <button type="button" class="project" disabled data-project="tours" aria-haspopup="dialog">
+            <span class="cover tours">
+              <img src="assets/images/mountain.webp" width="1536" height="1024" alt="">
+              <span class="mountain-logo" aria-hidden="true">
+                <svg viewBox="0 0 92 32"><path d="M1 30 25 7l7 7L46 1l14 13 7-7 24 23M15 30 46 1l31 29M31 30l15-14 15 14"/></svg>
+                Высота
+              </span>
+              <span class="launch"><svg aria-hidden="true"><use href="#diagonal"/></svg></span>
+            </span>
+            <span class="caption"><strong>Высота</strong><span>Сайт для авторских туров</span></span>
+            <span class="concept">Концепт</span>
+          </button>
+          <button type="button" class="project" disabled data-project="coffee" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/images/coffee.webp" width="1536" height="1024" alt="">
+              <span class="launch"><svg aria-hidden="true"><use href="#diagonal"/></svg></span>
+            </span>
+            <span class="caption"><strong>Forma</strong><span>Онлайн-меню кофейни</span></span>
+            <span class="concept">Концепт</span>
+          </button>
+          <button type="button" class="project" disabled data-project="detailing" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/images/car.webp" width="1536" height="1024" loading="lazy" alt="">
+              <span class="car-logo" aria-hidden="true">SHIFT</span>
+              <span class="launch"><svg aria-hidden="true"><use href="#diagonal"/></svg></span>
+            </span>
+            <span class="caption"><strong>Shift</strong><span>Telegram-бот для детейлинга</span></span>
+            <span class="concept">Концепт</span>
+          </button>
+        </div>
+        <div class="sr" id="gallery-status" role="status"></div>
+      </div>
+    </section>
+
+    <section id="services" class="wrap services" aria-labelledby="service-heading">
+      <h2 id="service-heading">Услуги</h2>
+      <div class="service-list">
+        <details>
+          <summary><svg class="service-icon" aria-hidden="true" viewBox="0 0 32 32"><rect x="2" y="4" width="28" height="24" rx="5"/><path d="M2 12h28M7 8h.1m3.7 0h.1"/></svg>
+            Сайты <svg class="toggle" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Лендинг, сайт компании или каталог. Продумываю структуру, рисую макет, адаптирую под телефон и подключаю заявки.</p>
+          <a href="#contact" data-telegram="Здравствуйте, Альберт! Хочу обсудить сайт для своего бизнеса.">Обсудить сайт <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </details>
+        <details>
+          <summary><svg class="service-icon" aria-hidden="true" viewBox="0 0 32 32"><path d="M8 4h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H14l-7 4v-4a6 6 0 0 1-5-6V10a6 6 0 0 1 6-6zM9 15h.2m6.7 0h.2m6.7 0h.2"/></svg>
+            Telegram-боты <svg class="toggle" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Запись на услуги, приём заказов и ответы на частые вопросы прямо в чате. Настраиваю уведомления для вас и клиентов.</p>
+          <a href="#contact" data-telegram="Здравствуйте, Альберт! Хочу обсудить Telegram-бота.">Обсудить бота <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </details>
+        <details>
+          <summary><svg class="service-icon" aria-hidden="true" viewBox="0 0 32 32"><path d="M4 14a12 12 0 0 1 24 0v8c0 5-3 7-7 7h-5"/><rect x="3" y="14" width="6" height="10" rx="3"/><rect x="23" y="14" width="6" height="10" rx="3"/></svg>
+            Поддержка <svg class="toggle" aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>После запуска обновляю цены, добавляю страницы, исправляю ошибки и проверяю, что заявки доходят до вас.</p>
+          <a href="#contact" data-telegram="Здравствуйте, Альберт! Хочу обсудить поддержку проекта.">Обсудить поддержку <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap contact" aria-labelledby="contact-heading">
+      <div>
+        <h2 id="contact-heading">Обсудим<br>ваш проект<span class="accent">?</span></h2>
+        <p>Расскажите о задаче. Оценю<br>сроки и стоимость проекта.</p>
+        <div class="actions">
+          <!-- Публичный контакт студии. Остальные ссылки на Telegram берутся отсюда. -->
+          <a id="telegram" class="button blue" href="https://t.me/Abe_p2p" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true"><use href="#send"/></svg> Написать в Telegram</a>
+          <button type="button" class="copy" hidden><span></span><svg aria-hidden="true"><use href="#copy"/></svg></button>
+        </div>
+        <div class="sr" id="copy-status" role="status"></div>
+      </div>
+      <img class="plane" width="1080" height="720" src="assets/images/plane.webp" alt="" loading="lazy">
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <small>© 2026 Albert Studio</small>
+    <a href="#top">Наверх <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <dialog id="demo" aria-labelledby="demo-heading">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div><h2 id="demo-heading">Демо проекта</h2><p id="demo-type"></p></div>
+        <button class="circle close" type="button" aria-label="Закрыть" autofocus><svg aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="demo-body"></div>
+      <div class="dialog-footer">
+        <small>Демо без отправки данных</small>
+        <a href="#contact" class="similar" data-telegram target="_blank" rel="noopener noreferrer">Хочу похожий проект <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+  <template id="counter">
+    <div class="counter"><button type="button">−</button><span></span><button type="button">+</button></div>
+  </template>
+  <template id="tours">
+    <section class="panel trip">
+      <h3>В горы на день</h3>
+      <label>Маршрут из Владикавказа
+        <select></select>
+      </label>
+      <p class="stops"></p>
+      <p class="price"></p>
+      <div class="guests"><strong>Гости</strong></div>
+      <div class="total">За поездку <output></output></div>
+    </section>
+  </template>
+  <template id="coffee">
+    <section class="panel cafe">
+      <h3>Кофе с собой</h3>
+      <div class="drinks"></div>
+      <div class="total">Ваш заказ <output></output></div>
+    </section>
+  </template>
+  <template id="drink">
+    <div class="drink">
+      <div><strong></strong><small></small></div>
+    </div>
+  </template>
+  <template id="detailing">
+    <section class="panel bot">
+      <h3>Запись в Shift</h3>
+      <div class="chat" role="log" aria-label="Демонстрация чата с ботом"></div>
+      <div class="choices"></div>
+      <button class="restart" type="button" hidden>Начать заново</button>
+    </section>
+  </template>
+</body>
+</html>
